@@ -1,0 +1,15 @@
+# Terraform working directories and state
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Variable files and saved plans can hold secrets
+*.tfvars
+*.tfplan
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Node.js dependencies
+node_modules/
