@@ -6,6 +6,7 @@
 # Variable files and saved plans can hold secrets
 *.tfvars
 *.tfplan
+secrets.env
 
 # Crash logs
 crash.log
